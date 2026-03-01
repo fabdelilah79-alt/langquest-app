@@ -1,0 +1,294 @@
+{
+  "app": {
+    "name": "LangQuest",
+    "tagline": "Tu Desafio de Idiomas"
+  },
+  "nav": {
+    "home": "Inicio",
+    "plan": "Plan",
+    "stats": "Estadisticas",
+    "achievements": "Logros",
+    "profile": "Perfil"
+  },
+  "onboarding": {
+    "step": "Paso {{current}} de {{total}}",
+    "next": "Siguiente",
+    "back": "Atras",
+    "skip": "Omitir",
+    "finish": "Finalizar",
+    "basicInfo": {
+      "title": "Empecemos",
+      "subtitle": "Cuentanos sobre ti",
+      "name": "Tu nombre",
+      "namePlaceholder": "Ingresa tu nombre",
+      "nativeLanguage": "Idioma nativo",
+      "age": "Edad (opcional)",
+      "agePlaceholder": "Tu edad"
+    },
+    "level": {
+      "title": "¿Cual es tu nivel?",
+      "subtitle": "Selecciona tu nivel actual de ingles",
+      "absoluteBeginner": "Principiante absoluto",
+      "absoluteBeginnerDesc": "No se nada de ingles",
+      "beginner": "Principiante",
+      "beginnerDesc": "Conozco algunas palabras y frases basicas",
+      "intermediate": "Intermedio",
+      "intermediateDesc": "Puedo tener conversaciones simples",
+      "advanced": "Avanzado",
+      "advancedDesc": "Puedo comunicarme con fluidez en la mayoria de situaciones"
+    },
+    "test": {
+      "title": "Test de nivel rapido",
+      "subtitle": "10 preguntas para encontrar tu nivel exacto",
+      "skipTest": "Omitir test",
+      "takeTest": "Hacer el test",
+      "question": "Pregunta {{current}} de {{total}}",
+      "result": "Tu nivel: {{level}}"
+    },
+    "goals": {
+      "title": "Elige tus objetivos",
+      "subtitle": "¿Que quieres lograr? (Seleccion multiple)",
+      "speaking": "Habla y comunicacion",
+      "speakingDesc": "Quiero hablar con fluidez en la vida diaria",
+      "reading": "Lectura",
+      "readingDesc": "Quiero leer libros y articulos",
+      "writing": "Escritura",
+      "writingDesc": "Quiero escribir cartas y ensayos",
+      "listening": "Comprension auditiva",
+      "listeningDesc": "Quiero entender peliculas y podcasts",
+      "grammar": "Gramatica",
+      "grammarDesc": "Quiero dominar las reglas gramaticales",
+      "vocabulary": "Vocabulario",
+      "vocabularyDesc": "Quiero ampliar mi vocabulario",
+      "business": "Ingles de negocios",
+      "businessDesc": "Lo necesito para el trabajo",
+      "testPrep": "Preparacion de examenes",
+      "testPrepDesc": "IELTS / TOEFL / Cambridge"
+    },
+    "commitment": {
+      "title": "Compromiso diario",
+      "subtitle": "¿Cuanto tiempo puedes dedicar al dia?",
+      "minutes": "{{count}} minutos/dia",
+      "msg10": "¡Inicio inteligente! La constancia importa mas que la duracion",
+      "msg15": "¡Gran eleccion! Veras un progreso constante",
+      "msg20": "¡Compromiso solido! Los resultados vendran rapido",
+      "msg30": "¡Gran dedicacion! Notaras una gran diferencia",
+      "msg45": "¡Impresionante! Vas en serio con esto",
+      "msg60": "¡Modo bestia! Nivel de atleta profesional"
+    }
+  },
+  "challenge": {
+    "title": "Elige tu desafio",
+    "subtitle": "Selecciona tu programa de entrenamiento",
+    "days30": {
+      "title": "Desafio de 30 dias",
+      "subtitle": "Inicio rapido",
+      "level": "Intensivo",
+      "goal": "Construir las bases",
+      "intensity": "Alto"
+    },
+    "days60": {
+      "title": "Desafio de 60 dias",
+      "subtitle": "Progreso equilibrado",
+      "level": "Equilibrado",
+      "goal": "Construir + Practicar",
+      "intensity": "Medio"
+    },
+    "days90": {
+      "title": "Desafio de 90 dias",
+      "subtitle": "Dominio completo",
+      "level": "Gradual",
+      "goal": "Dominio total",
+      "intensity": "Gradual"
+    },
+    "summary": {
+      "title": "Estas a punto de comenzar",
+      "challengeDays": "Desafio de {{days}} dias",
+      "yourGoals": "Tus objetivos",
+      "dailyTime": "Compromiso diario",
+      "level": "Nivel",
+      "startButton": "Comenzar el desafio ahora",
+      "minutes": "{{count}} min/dia"
+    },
+    "countdown": {
+      "ready": "¿Listo?",
+      "go": "¡VAMOS!"
+    }
+  },
+  "dashboard": {
+    "greeting": "¡Bienvenido de vuelta, {{name}}!",
+    "dayOf": "Dia {{current}} de {{total}}",
+    "streak": "¡Racha de {{count}} dias!",
+    "todayLesson": "Leccion de hoy",
+    "startLesson": "Comenzar leccion",
+    "continuLesson": "Continuar leccion",
+    "completed": "¡Completado!",
+    "stats": {
+      "totalTime": "Tiempo total",
+      "hours": "{{h}}h {{m}}m",
+      "newWords": "Palabras nuevas",
+      "words": "{{count}} palabras",
+      "xp": "Puntos XP",
+      "level": "Nivel"
+    },
+    "quickReview": "Repaso rapido",
+    "weeklyChallenge": "Desafio semanal"
+  },
+  "lesson": {
+    "timeLeft": "{{minutes}}:{{seconds}}",
+    "exercise": "Ejercicio {{current}} de {{total}}",
+    "flashcard": {
+      "tapToFlip": "Toca para voltear",
+      "knowIt": "Lo se",
+      "reviewIt": "Necesito repasar"
+    },
+    "multipleChoice": {
+      "choose": "Elige la respuesta correcta"
+    },
+    "sentenceOrder": {
+      "arrange": "Ordena las palabras para formar una oracion"
+    },
+    "fillBlank": {
+      "fill": "Completa el espacio en blanco"
+    },
+    "listening": {
+      "play": "Reproducir audio",
+      "whatHeard": "¿Que escuchaste?"
+    },
+    "complete": {
+      "title": "¡Bien hecho!",
+      "accuracy": "Precision",
+      "xpEarned": "XP ganados",
+      "timeSpent": "Tiempo empleado",
+      "streakBonus": "Bonificacion por racha",
+      "continue": "Continuar",
+      "correct": "Correcto",
+      "incorrect": "Incorrecto"
+    }
+  },
+  "plan": {
+    "title": "Plan de aprendizaje",
+    "week": "Semana {{number}}",
+    "today": "Hoy",
+    "restDay": "Dia de descanso y repaso",
+    "types": {
+      "speaking": "Expresion oral",
+      "reading": "Lectura",
+      "writing": "Escritura",
+      "listening": "Comprension auditiva",
+      "grammar": "Gramatica",
+      "vocabulary": "Vocabulario",
+      "review": "Repaso"
+    }
+  },
+  "stats": {
+    "title": "Estadisticas",
+    "overview": "Resumen",
+    "completedDays": "Dias completados",
+    "completionRate": "Tasa de finalizacion",
+    "currentStreak": "Racha actual",
+    "bestStreak": "Mejor racha",
+    "days": "{{count}} dias",
+    "weeklyActivity": "Actividad semanal",
+    "actual": "Real",
+    "target": "Objetivo",
+    "minutes": "min",
+    "heatmap": "Mapa de actividad",
+    "skillProgress": "Progreso de habilidades",
+    "accuracyRate": "Tasa de precision",
+    "hardestTopics": "Temas mas dificiles",
+    "projectedGoal": "Fecha estimada del objetivo",
+    "lastWeek": "Semana pasada",
+    "thisWeek": "Esta semana",
+    "vsLastWeek": "vs semana pasada"
+  },
+  "achievements": {
+    "title": "Logros",
+    "unlocked": "Desbloqueado",
+    "locked": "Bloqueado",
+    "firstLesson": "Primera leccion",
+    "firstLessonDesc": "El comienzo",
+    "streak7": "Racha de 7 dias",
+    "streak7Desc": "Semana ardiente",
+    "streak30": "Racha de 30 dias",
+    "streak30Desc": "Maquina imparable",
+    "words100": "100 palabras",
+    "words100Desc": "Coleccionista de palabras",
+    "xp1000": "1.000 XP",
+    "xp1000Desc": "Estrella en ascenso",
+    "challengeComplete": "Desafio completado",
+    "challengeCompleteDesc": "El campeon",
+    "words500": "500 palabras",
+    "words500Desc": "Maestro del vocabulario",
+    "perfectWeek": "Semana perfecta",
+    "perfectWeekDesc": "7 dias, todas las lecciones completadas"
+  },
+  "profile": {
+    "title": "Perfil",
+    "editProfile": "Editar perfil",
+    "settings": "Configuracion",
+    "reminderTime": "Hora del recordatorio",
+    "language": "Idioma de la aplicacion",
+    "darkMode": "Modo oscuro",
+    "lightMode": "Modo claro",
+    "resetChallenge": "Reiniciar desafio",
+    "resetConfirm": "¿Estas seguro? Esto reiniciara todo el progreso.",
+    "pastChallenges": "Desafios anteriores",
+    "noPastChallenges": "Aun no hay desafios anteriores",
+    "currentLevel": "Nivel actual",
+    "memberSince": "Miembro desde {{date}}"
+  },
+  "levels": {
+    "absoluteBeginner": "Principiante absoluto",
+    "beginner": "Principiante",
+    "beginnerPlus": "Principiante+",
+    "intermediate": "Intermedio",
+    "intermediatePlus": "Intermedio+",
+    "advanced": "Avanzado",
+    "learner": "Aprendiz",
+    "practitioner": "Practicante",
+    "expert": "Experto"
+  },
+  "motivation": {
+    "start": "El viaje de mil millas comienza con un solo paso",
+    "quarter": "¡Gran progreso! Sigue adelante",
+    "half": "¡Estas a mitad de camino! No te detengas ahora",
+    "threeQuarter": "¡Casi llegas! Eres imparable",
+    "almostDone": "¡Solo {{days}} dias mas! Eres una bestia",
+    "complete": "¡Eres un campeon! Desafio completado",
+    "streakMsg": "¡No rompas tu racha de {{count}} dias!"
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "loading": "Cargando...",
+    "error": "Algo salio mal",
+    "yes": "Si",
+    "no": "No"
+  },
+  "dictionary": {
+    "title": "Mi diccionario",
+    "search": "Buscar palabras...",
+    "all": "Todas",
+    "new": "Nuevas",
+    "learning": "Aprendiendo",
+    "mastered": "Dominadas",
+    "empty": "Aun no hay palabras. ¡Empieza a aprender para construir tu diccionario!"
+  },
+  "share": {
+    "title": "Comparte tu progreso",
+    "shareProgress": "Compartir",
+    "copied": "Copiado al portapapeles!"
+  },
+  "weeklyChallenge": {
+    "title": "Desafio semanal",
+    "progress": "{{current}} / {{target}}",
+    "bonusXP": "+{{xp}} XP de bonificacion",
+    "completed": "¡Desafio completado!",
+    "learnWords": "Aprende {{count}} palabras esta semana",
+    "perfectDays": "Completa {{count}} dias perfectos",
+    "studyMinutes": "Estudia durante {{count}} minutos"
+  }
+}

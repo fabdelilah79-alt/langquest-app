@@ -1,0 +1,294 @@
+{
+  "app": {
+    "name": "LangQuest",
+    "tagline": "Votre Defi Linguistique"
+  },
+  "nav": {
+    "home": "Accueil",
+    "plan": "Programme",
+    "stats": "Statistiques",
+    "achievements": "Accomplissements",
+    "profile": "Profil"
+  },
+  "onboarding": {
+    "step": "Etape {{current}} sur {{total}}",
+    "next": "Suivant",
+    "back": "Retour",
+    "skip": "Passer",
+    "finish": "Terminer",
+    "basicInfo": {
+      "title": "Commençons",
+      "subtitle": "Parlez-nous de vous",
+      "name": "Votre nom",
+      "namePlaceholder": "Entrez votre nom",
+      "nativeLanguage": "Langue maternelle",
+      "age": "Age (optionnel)",
+      "agePlaceholder": "Votre age"
+    },
+    "level": {
+      "title": "Quel est votre niveau ?",
+      "subtitle": "Selectionnez votre niveau actuel en anglais",
+      "absoluteBeginner": "Debutant absolu",
+      "absoluteBeginnerDesc": "Je ne connais rien en anglais",
+      "beginner": "Debutant",
+      "beginnerDesc": "Je connais quelques mots et expressions de base",
+      "intermediate": "Intermediaire",
+      "intermediateDesc": "Je peux avoir des conversations simples",
+      "advanced": "Avance",
+      "advancedDesc": "Je peux communiquer couramment dans la plupart des situations"
+    },
+    "test": {
+      "title": "Test de niveau rapide",
+      "subtitle": "10 questions pour determiner votre niveau exact",
+      "skipTest": "Passer le test",
+      "takeTest": "Passer le test",
+      "question": "Question {{current}} sur {{total}}",
+      "result": "Votre niveau : {{level}}"
+    },
+    "goals": {
+      "title": "Choisissez vos objectifs",
+      "subtitle": "Que voulez-vous atteindre ? (Selection multiple)",
+      "speaking": "Expression orale et communication",
+      "speakingDesc": "Je veux parler couramment au quotidien",
+      "reading": "Lecture",
+      "readingDesc": "Je veux lire des livres et des articles",
+      "writing": "Ecriture",
+      "writingDesc": "Je veux ecrire des lettres et des essais",
+      "listening": "Comprehension orale",
+      "listeningDesc": "Je veux comprendre les films et les podcasts",
+      "grammar": "Grammaire",
+      "grammarDesc": "Je veux maitriser les regles de grammaire",
+      "vocabulary": "Vocabulaire",
+      "vocabularyDesc": "Je veux enrichir mon vocabulaire",
+      "business": "Anglais des affaires",
+      "businessDesc": "J'en ai besoin pour le travail",
+      "testPrep": "Preparation aux examens",
+      "testPrepDesc": "IELTS / TOEFL / Cambridge"
+    },
+    "commitment": {
+      "title": "Engagement quotidien",
+      "subtitle": "Combien de temps pouvez-vous consacrer chaque jour ?",
+      "minutes": "{{count}} minutes/jour",
+      "msg10": "Debut intelligent ! La regularite compte plus que la duree",
+      "msg15": "Excellent choix ! Vous verrez des progres constants",
+      "msg20": "Engagement solide ! Les resultats viendront vite",
+      "msg30": "Forte dedication ! Vous remarquerez une grande difference",
+      "msg45": "Impressionnant ! Vous etes serieux",
+      "msg60": "Mode bete ! Niveau athlete professionnel"
+    }
+  },
+  "challenge": {
+    "title": "Choisissez votre defi",
+    "subtitle": "Selectionnez votre programme d'entrainement",
+    "days30": {
+      "title": "Defi 30 jours",
+      "subtitle": "Demarrage rapide",
+      "level": "Intensif",
+      "goal": "Construire les bases",
+      "intensity": "Eleve"
+    },
+    "days60": {
+      "title": "Defi 60 jours",
+      "subtitle": "Progres equilibre",
+      "level": "Equilibre",
+      "goal": "Construire + Pratiquer",
+      "intensity": "Moyen"
+    },
+    "days90": {
+      "title": "Defi 90 jours",
+      "subtitle": "Maitrise complete",
+      "level": "Progressif",
+      "goal": "Maitrise totale",
+      "intensity": "Progressif"
+    },
+    "summary": {
+      "title": "Vous etes sur le point de commencer",
+      "challengeDays": "Defi de {{days}} jours",
+      "yourGoals": "Vos objectifs",
+      "dailyTime": "Engagement quotidien",
+      "level": "Niveau",
+      "startButton": "Commencer le defi maintenant",
+      "minutes": "{{count}} min/jour"
+    },
+    "countdown": {
+      "ready": "Pret ?",
+      "go": "C'EST PARTI !"
+    }
+  },
+  "dashboard": {
+    "greeting": "Bon retour, {{name}} !",
+    "dayOf": "Jour {{current}} sur {{total}}",
+    "streak": "Serie de {{count}} jours !",
+    "todayLesson": "Leçon du jour",
+    "startLesson": "Commencer la leçon",
+    "continuLesson": "Continuer la leçon",
+    "completed": "Termine !",
+    "stats": {
+      "totalTime": "Temps total",
+      "hours": "{{h}}h {{m}}m",
+      "newWords": "Nouveaux mots",
+      "words": "{{count}} mots",
+      "xp": "Points XP",
+      "level": "Niveau"
+    },
+    "quickReview": "Revision rapide",
+    "weeklyChallenge": "Defi hebdomadaire"
+  },
+  "lesson": {
+    "timeLeft": "{{minutes}}:{{seconds}}",
+    "exercise": "Exercice {{current}} sur {{total}}",
+    "flashcard": {
+      "tapToFlip": "Appuyez pour retourner",
+      "knowIt": "Je le sais",
+      "reviewIt": "A revoir"
+    },
+    "multipleChoice": {
+      "choose": "Choisissez la bonne reponse"
+    },
+    "sentenceOrder": {
+      "arrange": "Arrangez les mots pour former une phrase"
+    },
+    "fillBlank": {
+      "fill": "Remplissez le blanc"
+    },
+    "listening": {
+      "play": "Lire l'audio",
+      "whatHeard": "Qu'avez-vous entendu ?"
+    },
+    "complete": {
+      "title": "Bien joue !",
+      "accuracy": "Precision",
+      "xpEarned": "XP gagnes",
+      "timeSpent": "Temps passe",
+      "streakBonus": "Bonus de serie",
+      "continue": "Continuer",
+      "correct": "Correct",
+      "incorrect": "Incorrect"
+    }
+  },
+  "plan": {
+    "title": "Plan d'apprentissage",
+    "week": "Semaine {{number}}",
+    "today": "Aujourd'hui",
+    "restDay": "Jour de repos et revision",
+    "types": {
+      "speaking": "Expression orale",
+      "reading": "Lecture",
+      "writing": "Ecriture",
+      "listening": "Comprehension orale",
+      "grammar": "Grammaire",
+      "vocabulary": "Vocabulaire",
+      "review": "Revision"
+    }
+  },
+  "stats": {
+    "title": "Statistiques",
+    "overview": "Vue d'ensemble",
+    "completedDays": "Jours termines",
+    "completionRate": "Taux de completion",
+    "currentStreak": "Serie actuelle",
+    "bestStreak": "Meilleure serie",
+    "days": "{{count}} jours",
+    "weeklyActivity": "Activite hebdomadaire",
+    "actual": "Reel",
+    "target": "Objectif",
+    "minutes": "min",
+    "heatmap": "Carte d'activite",
+    "skillProgress": "Progres des competences",
+    "accuracyRate": "Taux de precision",
+    "hardestTopics": "Sujets les plus difficiles",
+    "projectedGoal": "Date d'objectif projetee",
+    "lastWeek": "Semaine derniere",
+    "thisWeek": "Cette semaine",
+    "vsLastWeek": "vs semaine derniere"
+  },
+  "achievements": {
+    "title": "Accomplissements",
+    "unlocked": "Debloque",
+    "locked": "Verrouille",
+    "firstLesson": "Premiere leçon",
+    "firstLessonDesc": "Le commencement",
+    "streak7": "Serie de 7 jours",
+    "streak7Desc": "Semaine de feu",
+    "streak30": "Serie de 30 jours",
+    "streak30Desc": "Machine inarretable",
+    "words100": "100 mots",
+    "words100Desc": "Collectionneur de mots",
+    "xp1000": "1 000 XP",
+    "xp1000Desc": "Etoile montante",
+    "challengeComplete": "Defi termine",
+    "challengeCompleteDesc": "Le champion",
+    "words500": "500 mots",
+    "words500Desc": "Maitre du vocabulaire",
+    "perfectWeek": "Semaine parfaite",
+    "perfectWeekDesc": "7 jours, toutes les leçons terminees"
+  },
+  "profile": {
+    "title": "Profil",
+    "editProfile": "Modifier le profil",
+    "settings": "Parametres",
+    "reminderTime": "Heure de rappel",
+    "language": "Langue de l'application",
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair",
+    "resetChallenge": "Reinitialiser le defi",
+    "resetConfirm": "Etes-vous sur ? Cela reinitialise toute votre progression.",
+    "pastChallenges": "Defis passes",
+    "noPastChallenges": "Aucun defi passe pour le moment",
+    "currentLevel": "Niveau actuel",
+    "memberSince": "Membre depuis {{date}}"
+  },
+  "levels": {
+    "absoluteBeginner": "Debutant absolu",
+    "beginner": "Debutant",
+    "beginnerPlus": "Debutant+",
+    "intermediate": "Intermediaire",
+    "intermediatePlus": "Intermediaire+",
+    "advanced": "Avance",
+    "learner": "Apprenant",
+    "practitioner": "Praticien",
+    "expert": "Expert"
+  },
+  "motivation": {
+    "start": "Le voyage de mille lieues commence par un seul pas",
+    "quarter": "Excellents progres ! Continuez a avancer",
+    "half": "Vous etes a mi-chemin ! N'arretez pas maintenant",
+    "threeQuarter": "Presque arrive ! Vous etes inarretable",
+    "almostDone": "Plus que {{days}} jours ! Vous etes une bete",
+    "complete": "Vous etes un champion ! Defi termine",
+    "streakMsg": "Ne brisez pas votre serie de {{count}} jours !"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "yes": "Oui",
+    "no": "Non"
+  },
+  "dictionary": {
+    "title": "Mon dictionnaire",
+    "search": "Rechercher des mots...",
+    "all": "Tous",
+    "new": "Nouveaux",
+    "learning": "En cours",
+    "mastered": "Maitrises",
+    "empty": "Aucun mot pour le moment. Commencez a apprendre pour construire votre dictionnaire !"
+  },
+  "share": {
+    "title": "Partagez vos progres",
+    "shareProgress": "Partager",
+    "copied": "Copie dans le presse-papiers !"
+  },
+  "weeklyChallenge": {
+    "title": "Defi hebdomadaire",
+    "progress": "{{current}} / {{target}}",
+    "bonusXP": "+{{xp}} XP bonus",
+    "completed": "Defi termine !",
+    "learnWords": "Apprenez {{count}} mots cette semaine",
+    "perfectDays": "Completez {{count}} jours parfaits",
+    "studyMinutes": "Etudiez pendant {{count}} minutes"
+  }
+}

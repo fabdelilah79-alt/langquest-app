@@ -1,0 +1,294 @@
+{
+  "app": {
+    "name": "LangQuest",
+    "tagline": "تحدي اللغة الخاص بك"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "plan": "الخطة",
+    "stats": "الإحصائيات",
+    "achievements": "الإنجازات",
+    "profile": "الملف الشخصي"
+  },
+  "onboarding": {
+    "step": "الخطوة {{current}} من {{total}}",
+    "next": "التالي",
+    "back": "رجوع",
+    "skip": "تخطي",
+    "finish": "إنهاء",
+    "basicInfo": {
+      "title": "هيا نبدأ",
+      "subtitle": "أخبرنا عن نفسك",
+      "name": "اسمك",
+      "namePlaceholder": "أدخل اسمك",
+      "nativeLanguage": "اللغة الأم",
+      "age": "العمر (اختياري)",
+      "agePlaceholder": "عمرك"
+    },
+    "level": {
+      "title": "ما هو مستواك؟",
+      "subtitle": "اختر مستواك الحالي في الإنجليزية",
+      "absoluteBeginner": "مبتدئ تماماً",
+      "absoluteBeginnerDesc": "لا أعرف شيئاً عن الإنجليزية",
+      "beginner": "مبتدئ",
+      "beginnerDesc": "أعرف بعض الكلمات والعبارات الأساسية",
+      "intermediate": "متوسط",
+      "intermediateDesc": "أستطيع إجراء محادثات بسيطة",
+      "advanced": "متقدم",
+      "advancedDesc": "أستطيع التواصل بطلاقة في معظم المواقف"
+    },
+    "test": {
+      "title": "اختبار مستوى سريع",
+      "subtitle": "10 أسئلة لتحديد مستواك بدقة",
+      "skipTest": "تخطي الاختبار",
+      "takeTest": "ابدأ الاختبار",
+      "question": "السؤال {{current}} من {{total}}",
+      "result": "مستواك: {{level}}"
+    },
+    "goals": {
+      "title": "اختر أهدافك",
+      "subtitle": "ماذا تريد أن تحقق؟ (اختر عدة أهداف)",
+      "speaking": "المحادثة والتواصل",
+      "speakingDesc": "أريد التحدث بطلاقة في الحياة اليومية",
+      "reading": "القراءة",
+      "readingDesc": "أريد قراءة الكتب والمقالات",
+      "writing": "الكتابة",
+      "writingDesc": "أريد كتابة الرسائل والمقالات",
+      "listening": "الاستماع",
+      "listeningDesc": "أريد فهم الأفلام والبودكاست",
+      "grammar": "القواعد",
+      "grammarDesc": "أريد إتقان قواعد اللغة",
+      "vocabulary": "المفردات",
+      "vocabularyDesc": "أريد توسيع مفرداتي",
+      "business": "إنجليزي الأعمال",
+      "businessDesc": "أحتاجها للعمل",
+      "testPrep": "التحضير للاختبارات",
+      "testPrepDesc": "IELTS / TOEFL / Cambridge"
+    },
+    "commitment": {
+      "title": "الالتزام اليومي",
+      "subtitle": "كم من الوقت يمكنك تخصيصه يومياً؟",
+      "minutes": "{{count}} دقيقة/يوم",
+      "msg10": "بداية ذكية! الاستمرارية أهم من المدة",
+      "msg15": "اختيار رائع! ستلاحظ تقدماً مستمراً",
+      "msg20": "التزام قوي! النتائج ستأتي بسرعة",
+      "msg30": "تفانٍ قوي! ستلاحظ فرقاً كبيراً",
+      "msg45": "مثير للإعجاب! أنت جاد في هذا الأمر",
+      "msg60": "وحش! مستوى رياضي محترف"
+    }
+  },
+  "challenge": {
+    "title": "اختر تحديك",
+    "subtitle": "اختر برنامجك التدريبي",
+    "days30": {
+      "title": "تحدي 30 يوم",
+      "subtitle": "انطلاقة سريعة",
+      "level": "مكثف",
+      "goal": "بناء الأساسيات",
+      "intensity": "عالي"
+    },
+    "days60": {
+      "title": "تحدي 60 يوم",
+      "subtitle": "تقدم متوازن",
+      "level": "متوازن",
+      "goal": "بناء + تمرين",
+      "intensity": "متوسط"
+    },
+    "days90": {
+      "title": "تحدي 90 يوم",
+      "subtitle": "إتقان كامل",
+      "level": "تدريجي",
+      "goal": "إتقان شامل",
+      "intensity": "تدريجي"
+    },
+    "summary": {
+      "title": "أنت على وشك البدء",
+      "challengeDays": "تحدي {{days}} يوم",
+      "yourGoals": "أهدافك",
+      "dailyTime": "الالتزام اليومي",
+      "level": "المستوى",
+      "startButton": "ابدأ التحدي الآن",
+      "minutes": "{{count}} دقيقة/يوم"
+    },
+    "countdown": {
+      "ready": "مستعد؟",
+      "go": "انطلق!"
+    }
+  },
+  "dashboard": {
+    "greeting": "مرحباً بعودتك، {{name}}!",
+    "dayOf": "اليوم {{current}} من {{total}}",
+    "streak": "سلسلة {{count}} يوم!",
+    "todayLesson": "درس اليوم",
+    "startLesson": "ابدأ الدرس",
+    "continuLesson": "أكمل الدرس",
+    "completed": "مكتمل!",
+    "stats": {
+      "totalTime": "الوقت الإجمالي",
+      "hours": "{{h}}س {{m}}د",
+      "newWords": "كلمات جديدة",
+      "words": "{{count}} كلمة",
+      "xp": "نقاط XP",
+      "level": "المستوى"
+    },
+    "quickReview": "مراجعة سريعة",
+    "weeklyChallenge": "التحدي الأسبوعي"
+  },
+  "lesson": {
+    "timeLeft": "{{minutes}}:{{seconds}}",
+    "exercise": "التمرين {{current}} من {{total}}",
+    "flashcard": {
+      "tapToFlip": "اضغط للقلب",
+      "knowIt": "أعرفها",
+      "reviewIt": "تحتاج مراجعة"
+    },
+    "multipleChoice": {
+      "choose": "اختر الإجابة الصحيحة"
+    },
+    "sentenceOrder": {
+      "arrange": "رتّب الكلمات لتكوين جملة"
+    },
+    "fillBlank": {
+      "fill": "املأ الفراغ"
+    },
+    "listening": {
+      "play": "تشغيل الصوت",
+      "whatHeard": "ماذا سمعت؟"
+    },
+    "complete": {
+      "title": "أحسنت!",
+      "accuracy": "الدقة",
+      "xpEarned": "نقاط XP المكتسبة",
+      "timeSpent": "الوقت المستغرق",
+      "streakBonus": "مكافأة السلسلة",
+      "continue": "متابعة",
+      "correct": "صحيح",
+      "incorrect": "خطأ"
+    }
+  },
+  "plan": {
+    "title": "خطة التعلم",
+    "week": "الأسبوع {{number}}",
+    "today": "اليوم",
+    "restDay": "يوم راحة ومراجعة",
+    "types": {
+      "speaking": "محادثة",
+      "reading": "قراءة",
+      "writing": "كتابة",
+      "listening": "استماع",
+      "grammar": "قواعد",
+      "vocabulary": "مفردات",
+      "review": "مراجعة"
+    }
+  },
+  "stats": {
+    "title": "الإحصائيات",
+    "overview": "نظرة عامة",
+    "completedDays": "الأيام المكتملة",
+    "completionRate": "نسبة الإنجاز",
+    "currentStreak": "السلسلة الحالية",
+    "bestStreak": "أفضل سلسلة",
+    "days": "{{count}} يوم",
+    "weeklyActivity": "النشاط الأسبوعي",
+    "actual": "الفعلي",
+    "target": "المستهدف",
+    "minutes": "دقيقة",
+    "heatmap": "خريطة النشاط",
+    "skillProgress": "تقدم المهارات",
+    "accuracyRate": "نسبة الدقة",
+    "hardestTopics": "أصعب المواضيع",
+    "projectedGoal": "تاريخ الهدف المتوقع",
+    "lastWeek": "الأسبوع الماضي",
+    "thisWeek": "هذا الأسبوع",
+    "vsLastWeek": "مقارنة بالأسبوع الماضي"
+  },
+  "achievements": {
+    "title": "الإنجازات",
+    "unlocked": "مفتوح",
+    "locked": "مقفل",
+    "firstLesson": "الدرس الأول",
+    "firstLessonDesc": "البداية",
+    "streak7": "سلسلة 7 أيام",
+    "streak7Desc": "أسبوع ناري",
+    "streak30": "سلسلة 30 يوم",
+    "streak30Desc": "آلة لا تتوقف",
+    "words100": "100 كلمة",
+    "words100Desc": "جامع الكلمات",
+    "xp1000": "1,000 نقطة XP",
+    "xp1000Desc": "نجم صاعد",
+    "challengeComplete": "التحدي مكتمل",
+    "challengeCompleteDesc": "البطل",
+    "words500": "500 كلمة",
+    "words500Desc": "سيد المفردات",
+    "perfectWeek": "أسبوع مثالي",
+    "perfectWeekDesc": "7 أيام، جميع الدروس مكتملة"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "editProfile": "تعديل الملف الشخصي",
+    "settings": "الإعدادات",
+    "reminderTime": "وقت التذكير",
+    "language": "لغة التطبيق",
+    "darkMode": "الوضع الداكن",
+    "lightMode": "الوضع الفاتح",
+    "resetChallenge": "إعادة تعيين التحدي",
+    "resetConfirm": "هل أنت متأكد؟ سيتم إعادة تعيين كل التقدم.",
+    "pastChallenges": "التحديات السابقة",
+    "noPastChallenges": "لا توجد تحديات سابقة بعد",
+    "currentLevel": "المستوى الحالي",
+    "memberSince": "عضو منذ {{date}}"
+  },
+  "levels": {
+    "absoluteBeginner": "مبتدئ تماماً",
+    "beginner": "مبتدئ",
+    "beginnerPlus": "مبتدئ+",
+    "intermediate": "متوسط",
+    "intermediatePlus": "متوسط+",
+    "advanced": "متقدم",
+    "learner": "متعلم",
+    "practitioner": "ممارس",
+    "expert": "خبير"
+  },
+  "motivation": {
+    "start": "رحلة الألف ميل تبدأ بخطوة واحدة",
+    "quarter": "تقدم رائع! استمر في المضي قدماً",
+    "half": "أنت في منتصف الطريق! لا تتوقف الآن",
+    "threeQuarter": "أوشكت على الوصول! أنت لا تُوقف",
+    "almostDone": "باقي {{days}} يوم فقط! أنت وحش",
+    "complete": "أنت بطل! التحدي مكتمل",
+    "streakMsg": "لا تكسر سلسلة {{count}} يوم!"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "close": "إغلاق",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ ما",
+    "yes": "نعم",
+    "no": "لا"
+  },
+  "dictionary": {
+    "title": "قاموسي",
+    "search": "ابحث عن كلمات...",
+    "all": "الكل",
+    "new": "جديدة",
+    "learning": "قيد التعلم",
+    "mastered": "متقنة",
+    "empty": "لا توجد كلمات بعد. ابدأ التعلم لبناء قاموسك!"
+  },
+  "share": {
+    "title": "شارك تقدمك",
+    "shareProgress": "مشاركة",
+    "copied": "تم النسخ!"
+  },
+  "weeklyChallenge": {
+    "title": "التحدي الأسبوعي",
+    "progress": "{{current}} / {{target}}",
+    "bonusXP": "+{{xp}} نقاط XP إضافية",
+    "completed": "التحدي مكتمل!",
+    "learnWords": "تعلم {{count}} كلمة هذا الأسبوع",
+    "perfectDays": "أكمل {{count}} أيام مثالية",
+    "studyMinutes": "ادرس لمدة {{count}} دقيقة"
+  }
+}
